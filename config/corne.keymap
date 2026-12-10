@@ -165,7 +165,7 @@
     macros {
     
         REF: REF {
-            compatible = "smk,behavior-macro";
+            compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings
                 = <&macro_press &kp LCTRL>
