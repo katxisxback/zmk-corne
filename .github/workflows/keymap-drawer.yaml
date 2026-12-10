@@ -9,7 +9,7 @@ on:
     branches: # only branches: from a tag there is no branch to push the drawings to
       - "**"
     paths:
-      - "config/corne.keymap"
+      - "config/*.keymap"
       - "config/config_keymap-drawer.yaml"
       - .github/workflows/keymap-drawer.yaml
 
