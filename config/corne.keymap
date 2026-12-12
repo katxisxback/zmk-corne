@@ -85,7 +85,7 @@
 // |     | CAD  | LOCK |      | ALT   |      |   | MUTE | TAB | STAB | PIC  | CLIP |     |
 //                     |      |       |      |   |      |     | CBCK |
                         bindings = <
-   &none &C_BKLT_TOG     &none     &REF     &none     &none      &kp C_VOL_UP &none      &none       &kp LC(O)     &kp LC(F)  &none
+   &none &none     &none     &REF     &none     &none      &kp C_VOL_UP &none      &none       &kp LC(O)     &kp LC(F)  &none
    &none &kp LC(Z)       &kp LC(X) &kp LC(C) &kp LC(V) &kp LC(S)  &kp C_VOL_DN &caps_word &kp CAPS    &kp LC(A)     &kp LC(H) &none
    &none &kp LC(LA(DEL)) &kp LG(L) &none     &kp LALT  &none      &kp C_MUTE   &kp TAB    &kp LS(TAB) &kp LG(LS(S)) &kp LG(V) &none
                              &none     &none     &none      &none        &none      &kp LC(BSPC)
