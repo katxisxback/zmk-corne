@@ -1,6 +1,7 @@
-layout: {zmk_keyboard: corne, layout_name: five_column_transform}
+layout: {zmk_keyboard: corne}
 layers:
   BASE:
+  - ''
   - {t: F, h: Sft+F}
   - {t: L, h: Sft+L}
   - {t: H, h: Sft+H}
@@ -11,6 +12,8 @@ layers:
   - {t: U, h: Sft+U}
   - {t: O, h: Sft+O}
   - {t: Y, h: Sft+Y}
+  - ''
+  - ''
   - {t: S, h: Sft+S}
   - {t: R, h: Sft+R}
   - {t: N, h: Sft+N}
@@ -21,6 +24,8 @@ layers:
   - {t: E, h: Sft+E}
   - {t: A, h: Sft+A}
   - {t: I, h: Sft+I}
+  - ''
+  - ''
   - {t: X, h: Sft+X}
   - {t: '''', h: Sft+'}
   - {t: B, h: Sft+B}
@@ -31,6 +36,7 @@ layers:
   - {t: ',', h: 'Sft+,'}
   - {t: ., h: Sft+.}
   - {t: ;, h: Sft+;}
+  - ''
   - {t: Esc, h: RSYM}
   - NUM
   - {t: ↹, h: EDIT}
@@ -38,6 +44,7 @@ layers:
   - {t: ␣, h: LSYM}
   - {t: '$$mdi:backspace-outline$$', h: MOVE}
   NUM:
+  - ''
   - LNLCK
   - ''
   - ''
@@ -48,6 +55,8 @@ layers:
   - '8'
   - '9'
   - '*'
+  - ''
+  - ''
   - $$mdi:apple-keyboard-command$$
   - $$mdi:apple-keyboard-control$$
   - $$mdi:apple-keyboard-option$$
@@ -63,11 +72,14 @@ layers:
   - ''
   - ''
   - ''
+  - ''
+  - ''
   - ','
   - '1'
   - '2'
   - '3'
   - +
+  - ''
   - ''
   - {type: held}
   - ''
@@ -75,6 +87,7 @@ layers:
   - '0'
   - '='
   EDIT:
+  - ''
   - ''
   - ''
   - '&REF'
@@ -85,6 +98,8 @@ layers:
   - ''
   - Ctl+O
   - Ctl+F
+  - ''
+  - ''
   - Ctl+Z
   - Ctl+X
   - Ctl+C
@@ -95,6 +110,8 @@ layers:
   - Caps Lock
   - Ctl+A
   - Ctl+H
+  - ''
+  - ''
   - Ctl+Alt+⌦
   - Lock
   - ''
@@ -105,6 +122,7 @@ layers:
   - Win Prev
   - Gui+Sft+S
   - Gui+V
+  - ''
   - ''
   - ''
   - {type: held}
@@ -118,10 +136,13 @@ layers:
   - ''
   - ''
   - ''
+  - ''
   - F7
   - F8
   - F9
   - F12
+  - ''
+  - ''
   - BT 1
   - BT 2
   - BT 3
@@ -132,6 +153,8 @@ layers:
   - F5
   - F6
   - F11
+  - ''
+  - ''
   - BT CLR
   - ''
   - ''
@@ -145,15 +168,19 @@ layers:
   - ''
   - ''
   - ''
+  - ''
   - {type: held}
   - ''
   - ''
   LSYM:
   - ''
+  - ''
   - .
   - '*'
   - AMPS
   - +
+  - ''
+  - ''
   - ''
   - ''
   - ''
@@ -170,10 +197,13 @@ layers:
   - ''
   - ''
   - ''
+  - ''
+  - ''
   - <
   - '>'
   - '%'
   - '@'
+  - ''
   - ''
   - ''
   - ''
@@ -191,10 +221,13 @@ layers:
   - ''
   - ''
   - ''
+  - ''
   - '*'
   - '['
   - ^
   - ']'
+  - ''
+  - ''
   - ''
   - ''
   - ''
@@ -211,10 +244,13 @@ layers:
   - ''
   - ''
   - ''
+  - ''
+  - ''
   - '|'
   - '{'
   - '#'
   - '}'
+  - ''
   - ''
   - {type: held}
   - ''
@@ -229,10 +265,13 @@ layers:
   - ''
   - ''
   - ''
+  - ''
   - Home
   - ↑
   - End
   - Page Up
+  - ''
+  - ''
   - {t: '$$mdi:apple-keyboard-command$$', h: sticky}
   - {t: '$$mdi:apple-keyboard-control$$', h: sticky}
   - {t: '$$mdi:apple-keyboard-option$$', h: sticky}
@@ -243,6 +282,9 @@ layers:
   - ↓
   - →
   - Page Down
+  - ''
+  - ''
+  - ''
   - ''
   - ''
   - ''
