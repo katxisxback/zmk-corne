@@ -55,9 +55,9 @@
 // |     |  X  |  '  |  B  |  M  |  J  |   |  P  |  G   |  ,  |  .  |  ;  |     |
 //             |  L5/ESC | L1 | L3/TAB |   | L2/ENT | L4/SPACE | L6/BSPC  |
                         bindings = <
-   AS(F) AS(L)   AS(H) AS(V) AS(Z)   AS(Q) AS(W)  AS(U)     AS(O)   AS(Y)   
-   AS(S) AS(R)   AS(N) AS(T) AS(K)   AS(C) AS(D)  AS(E)     AS(A)   AS(I)   
-   AS(X) AS(SQT) AS(B) AS(M) AS(J)   AS(P) AS(G)  AS(COMMA) AS(DOT) AS(SEMI) 
+   &none AS(F) AS(L)   AS(H) AS(V) AS(Z)   AS(Q) AS(W)  AS(U)     AS(O)   AS(Y)     &none
+   &none AS(S) AS(R)   AS(N) AS(T) AS(K)   AS(C) AS(D)  AS(E)     AS(A)   AS(I)     &none
+   &none AS(X) AS(SQT) AS(B) AS(M) AS(J)   AS(P) AS(G)  AS(COMMA) AS(DOT) AS(SEMI)  &none
          &lt 5 ESC &mo 1 &lt 2 TAB  &lt 3 ENTER &lt 4 SPACE &lt 6 BSPC
                         >;
                 };
@@ -70,9 +70,9 @@
 // |     |     |     |     |     |     |   |  ,  |  1  |  2  |  3  |  +  |     |
 //                   |     |     |     |   |  \  |  0  |  =  |
                         bindings = <
-    &kp LNLCK &none     &none    &none       &none   &kp SLASH  &kp N7  &kp N8  &kp N9  &kp STAR   
-    &kp LGUI  &kp LCTRL &kp LALT &kp LSHIFT  &none   &kp DOT    &kp N4  &kp N5  &kp N6  &kp MINUS  
-    &none     &none     &none    &none       &none   &kp COMMA  &kp N1  &kp N2  &kp N3  &kp PLUS  
+    &none &kp LNLCK &none     &none    &none       &none   &kp SLASH  &kp N7  &kp N8  &kp N9  &kp STAR   &none
+    &none &kp LGUI  &kp LCTRL &kp LALT &kp LSHIFT  &none   &kp DOT    &kp N4  &kp N5  &kp N6  &kp MINUS  &none
+    &none &none     &none     &none    &none       &none   &kp COMMA  &kp N1  &kp N2  &kp N3  &kp PLUS   &none
                         &none    &none       &none   &kp BSLH   &kp N0  &kp EQUAL
                         >;
                 };
@@ -85,9 +85,9 @@
 // |     | CAD  | LOCK |      | ALT   |      |   | MUTE | TAB | STAB | PIC  | CLIP |     |
 //                     |      |       |      |   |      |     | CBCK |
                         bindings = <
-   &none           &none     &REF     &none     &none      &kp C_VOL_UP &none      &none       &kp LC(O)     &kp LC(F) 
-   &kp LC(Z)       &kp LC(X) &kp LC(C) &kp LC(V) &kp LC(S)  &kp C_VOL_DN &caps_word &kp CAPS    &kp LC(A)     &kp LC(H) 
-   &kp LC(LA(DEL)) &kp LG(L) &none     &kp LALT  &none      &kp C_MUTE   &kp TAB    &kp LS(TAB) &kp LG(LS(S)) &kp LG(V) 
+   &none &none           &none     &REF     &none     &none      &kp C_VOL_UP &none      &none       &kp LC(O)     &kp LC(F)  &none
+   &none &kp LC(Z)       &kp LC(X) &kp LC(C) &kp LC(V) &kp LC(S)  &kp C_VOL_DN &caps_word &kp CAPS    &kp LC(A)     &kp LC(H) &none
+   &none &kp LC(LA(DEL)) &kp LG(L) &none     &kp LALT  &none      &kp C_MUTE   &kp TAB    &kp LS(TAB) &kp LG(LS(S)) &kp LG(V) &none
                              &none     &none     &none      &none        &none      &kp LC(BSPC)
                         >;
                 };
@@ -100,9 +100,9 @@
 // |     | BTCLR |     |     | ALT |     |   |     | F1  | F2  | F3  | F10 |     |
 //                     |     |     |     |   |     |     |     |
                         bindings = <
-   &none        &none        &none        &none        &none   &none  &kp F7 &kp F8 &kp F9 &kp F12
-   &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &none   &none  &kp F4 &kp F5 &kp F6 &kp F11
-   &bt BT_CLR   &none        &none        &kp LALT     &none   &none  &kp F1 &kp F2 &kp F3 &kp F10
+   &none &none        &none        &none        &none        &none   &none  &kp F7 &kp F8 &kp F9 &kp F12 &none
+   &none &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &none   &none  &kp F4 &kp F5 &kp F6 &kp F11 &none
+   &none &bt BT_CLR   &none        &none        &kp LALT     &none   &none  &kp F1 &kp F2 &kp F3 &kp F10 &none
                              &none        &none        &none   &none  &none  &none
                         >;
                 };
@@ -115,9 +115,9 @@
 // |     |     |  <  |  >  |  %  |  @  |   |     |     |     |     |     |     |
 //                   |     |  =  |  \  |   |     |     |     |
                         bindings = <
-   &none  &kp DOT   &kp STAR &kp AMPS  &kp PLUS      &none  &none  &none  &none  &none
-   &none  &kp QMARK &kp EXCL &kp SLASH &kp PIPE      &none  &none  &none  &none  &none
-   &none  &kp LT    &kp GT   &kp PRCNT &kp AT        &none  &none  &none  &none  &none
+   &none &none  &kp DOT   &kp STAR &kp AMPS  &kp PLUS      &none  &none  &none  &none  &none &none
+   &none &none  &kp QMARK &kp EXCL &kp SLASH &kp PIPE      &none  &none  &none  &none  &none &none
+   &none &none  &kp LT    &kp GT   &kp PRCNT &kp AT        &none  &none  &none  &none  &none &none
                     &none    &kp EQUAL &kp BSLH      &none  &none  &none
                         >;
                 };
@@ -130,9 +130,9 @@
 // |     |     |     |     |     |     |   |  |  |  {  |  #  |  }  |     |     |
 //                   |     |     |     |   |  \  |  _  | DEL |
                         bindings = <
-   &none  &none  &none  &none  &none   &kp STAR  &kp LBKT  &kp CARET &kp RBKT &none
-   &none  &none  &none  &none  &none   &kp QMARK &kp LPAR  &kp DLLR  &kp RPAR &none
-   &none  &none  &none  &none  &none   &kp PIPE  &kp LBRC  &kp HASH  &kp RBRC &none
+   &none &none  &none  &none  &none  &none   &kp STAR  &kp LBKT  &kp CARET &kp RBKT &none &none
+   &none &none  &none  &none  &none  &none   &kp QMARK &kp LPAR  &kp DLLR  &kp RPAR &none &none
+   &none &none  &none  &none  &none  &none   &kp PIPE  &kp LBRC  &kp HASH  &kp RBRC &none &none
                  &none  &none  &none   &kp BSLH &kp UNDER &kp DEL
                         >;
                 };
@@ -145,9 +145,9 @@
 // |     |      |      |      |      |     |   |     |      |      |       |      |     |
 //                     |      |      |     |   |     |      |      |
                         bindings = <
-   &none    &none     &none    &none      &none   &none  &kp HOME &kp UP   &kp END   &kp PG_UP
-   &sk LGUI &sk LCTRL &sk LALT &sk LSHIFT &none   &none  &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN
-   &none    &none     &none    &none      &none   &none  &none    &none    &none     &none
+   &none &none    &none     &none    &none      &none   &none  &kp HOME &kp UP   &kp END   &kp PG_UP &none
+   &none &sk LGUI &sk LCTRL &sk LALT &sk LSHIFT &none   &none  &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN &none
+   &none &none    &none     &none    &none      &none   &none  &none    &none    &none     &none     &none
                       &none    &none      &none   &none  &none    &none
                         >;
                 };
